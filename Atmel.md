@@ -1,0 +1,1 @@
+Atmel, a popular chip manufacturer was purchased by Microchip in 2016. Their FLIP firmware flashing tool was no longer able to be found on the original link. Grab the latest version [here](https://www.microchip.com/developmenttools/ProductDetails/flip).
